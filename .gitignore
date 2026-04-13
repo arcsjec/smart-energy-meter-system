@@ -1,0 +1,21 @@
+# Arduino build artifacts
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+
+# IDE/system files
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Local secrets
+secrets.h
+*.local.h
+
+# Logs
+*.log
